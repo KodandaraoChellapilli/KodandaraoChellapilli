@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=gradient&customColorList=6,11,20&text=Vinny%20Chellapilli&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Agentic%20AI%20Engineer&descSize=18&descAlignY=62" alt="Vinny Chellapilli, Agentic AI Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=170&color=0:4F46E5,50:7C3AED,100:06B6D4&text=Vinny%20Chellapilli&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Agentic%20AI%20Engineer&descSize=20&descAlignY=62" alt="Vinny Chellapilli, Agentic AI Engineer" width="100%" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7C6CFF&center=true&vCenter=true&width=620&lines=Machine+Learning+%26+Data+Science;LLM+Applications+%26+RAG;Agentic+AI+Systems;Full-Stack+Engineering)](https://engineering-portfolio-platform.vercel.app/)
+**Machine Learning · Data Science · LLM Applications · Full-Stack Engineering**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C6CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://engineering-portfolio-platform.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinodh-chellapilli)
@@ -84,11 +84,11 @@ More case studies, including RAG, data science and full-stack work with architec
 
 **Languages and data**
 
-![Python](https://skillicons.dev/icons?i=python,java,ts,js,sql&theme=dark)
+![Python](https://skillicons.dev/icons?i=py,java,ts,js&theme=dark) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Machine learning**
 
-![ML](https://skillicons.dev/icons?i=sklearn,tensorflow,pandas,numpy&theme=dark)
+![ML](https://skillicons.dev/icons?i=sklearn,tensorflow&theme=dark) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge)
 
 **Applications and APIs**
 
@@ -96,7 +96,7 @@ More case studies, including RAG, data science and full-stack work with architec
 
 **Databases and cloud**
 
-![Data](https://skillicons.dev/icons?i=postgres,mysql,snowflake,aws&theme=dark)
+![Data](https://skillicons.dev/icons?i=postgres,mysql,aws&theme=dark) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
 **Tooling**
 
@@ -110,4 +110,4 @@ More case studies, including RAG, data science and full-stack work with architec
 - **Software Engineer**, Renewable Innovations (2023 to present): React and Spring Boot internal applications.
 - B.S. Computer Science, Brigham Young University–Hawaii. I also teach Python, SQL, machine learning and data engineering.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=gradient&customColorList=6,11,20&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:4F46E5,50:7C3AED,100:06B6D4&section=footer" width="100%" alt="" />
