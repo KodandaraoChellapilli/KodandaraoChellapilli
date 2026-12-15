@@ -14,7 +14,7 @@
 
 I build LLM applications, machine learning systems and data pipelines, plus the full-stack software around them. I currently work on a production AI assistant at Renewable Innovations, built on retrieval-augmented generation, tool calling and guardrails. Based in Lindon, Utah.
 
-| | |
+| Focus | Topics |
 |---|---|
 | **Agentic AI** | RAG, tool calling, LangGraph agents, guardrails |
 | **ML and Data Science** | Modelling, evaluation, EDA, feature engineering, MLOps |
