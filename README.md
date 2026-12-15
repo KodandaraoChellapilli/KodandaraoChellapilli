@@ -14,69 +14,28 @@
 
 I build LLM applications, machine learning systems and data pipelines, plus the full-stack software around them. I currently work on a production AI assistant at Renewable Innovations, built on retrieval-augmented generation, tool calling and guardrails. Based in Lindon, Utah.
 
-<table>
-<tr>
-<td width="25%" valign="top">
-
-**Agentic AI**<br/>
-RAG, tool calling, LangGraph agents, guardrails
-
-</td>
-<td width="25%" valign="top">
-
-**ML and Data Science**<br/>
-Modelling, evaluation, EDA, feature engineering, MLOps
-
-</td>
-<td width="25%" valign="top">
-
-**Data Engineering**<br/>
-SQL, dbt, Snowflake, pandas, Power BI
-
-</td>
-<td width="25%" valign="top">
-
-**Software Engineering**<br/>
-React, TypeScript, Spring Boot, Flask, FastAPI
-
-</td>
-</tr>
-</table>
+| | |
+|---|---|
+| **Agentic AI** | RAG, tool calling, LangGraph agents, guardrails |
+| **ML and Data Science** | Modelling, evaluation, EDA, feature engineering, MLOps |
+| **Data Engineering** | SQL, dbt, Snowflake, pandas, Power BI |
+| **Software Engineering** | React, TypeScript, Spring Boot, Flask, FastAPI |
 
 ## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### [EstateIQ](https://github.com/KodandaraoChellapilli/bangalore-house-price-predictor)
 ![ML](https://img.shields.io/badge/Machine_Learning-7C6CFF?style=flat-square) ![Live](https://img.shields.io/badge/Live_demo-2EA043?style=flat-square)
 
-Bangalore house price estimator. Compares five regression models and serves the best one through a Flask API with a React client.
+Bangalore house price estimator. Compares five regression models and serves the best one through a Flask API with a React client. **Test R² 0.851** on 7,239 cleaned listings.
 
-**Test R² 0.851** on 7,239 cleaned listings.
-
-`Python` `scikit-learn` `Flask` `React` `MLflow`
-
-[Repository](https://github.com/KodandaraoChellapilli/bangalore-house-price-predictor) · [Live demo](https://bangalore-house-price-predictor-nu.vercel.app)
-
-</td>
-<td width="50%" valign="top">
+`Python` `scikit-learn` `Flask` `React` `MLflow` · [Repository](https://github.com/KodandaraoChellapilli/bangalore-house-price-predictor) · [Live demo](https://bangalore-house-price-predictor-nu.vercel.app)
 
 ### [CoreBuild AI](https://github.com/KodandaraoChellapilli/ai-operations-command-center)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-00B8D4?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-F59E0B?style=flat-square)
 
-Multi-tenant AI operations workspace: document upload, retrieval-grounded assistant, LangGraph agents and auditable workflows.
+Multi-tenant AI operations workspace: document upload, retrieval-grounded assistant, LangGraph agents and auditable workflows, with role-based access, run history and a Dockerized stack.
 
-**Role-based access, run history, Dockerized stack.**
-
-`FastAPI` `LangGraph` `PostgreSQL` `pgvector` `React`
-
-[Repository](https://github.com/KodandaraoChellapilli/ai-operations-command-center)
-
-</td>
-</tr>
-</table>
+`FastAPI` `LangGraph` `PostgreSQL` `pgvector` `React` · [Repository](https://github.com/KodandaraoChellapilli/ai-operations-command-center)
 
 More case studies, including RAG, data science and full-stack work with architecture diagrams, are on the [portfolio site](https://engineering-portfolio-platform.vercel.app/). Some of that code lives in private repositories.
 
