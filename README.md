@@ -4,7 +4,7 @@
 
 **Machine Learning · Data Science · LLM Applications · Full-Stack Engineering**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C6CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://engineering-portfolio-platform.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C6CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://ml-portfolio-indol.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinodh-chellapilli)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinnychellapilli@gmail.com)
 
@@ -12,7 +12,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:4F46E5,100:06B6D4&text=About&fontSize=22&fontColor=ffffff&fontAlignY=52" width="100%" alt="About" />
 
-I build LLM applications, machine learning systems and data pipelines, plus the full-stack software around them. I currently work on a production AI assistant at Renewable Innovations, built on retrieval-augmented generation, tool calling and guardrails. Based in Lindon, Utah.
+I build LLM applications, machine learning systems and data pipelines, plus the full-stack software around them. I currently work on an internal AI assistant at Renewable Innovations, built on retrieval-augmented generation, tool calling and guardrails. Based in Orem, Utah.
 
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge) ![Data Engineering](https://img.shields.io/badge/Data_Engineering-06B6D4?style=for-the-badge) ![Software Engineering](https://img.shields.io/badge/Software_Engineering-10B981?style=for-the-badge)
 
@@ -74,9 +74,11 @@ Dance-studio management platform: students and families, classes and calendar, r
 | [Intent Classifier](https://github.com/KodandaraoChellapilli/Intent-Classifier-Model) | Small text classifier served over an API (demo) | scikit-learn, Flask |
 | [RouteHive](https://github.com/KodandaraoChellapilli/routehive) | Travel-booking front end with a mock API (early stage) | Angular, Express |
 
-**Designs and specifications (not yet built):** [AI Technical Demo Platform](https://github.com/KodandaraoChellapilli/ai-technical-demo-platform), a multi-agent platform that turns a learning objective into a verified tutorial, and [JobPilotAI](https://github.com/KodandaraoChellapilli/JobPilotAI), an AI job-application assistant.
+**Working MVP:** [JobPilotAI](https://github.com/KodandaraoChellapilli/JobPilotAI) (v0.1.0), a job-search assistant that ranks jobs, tailors a resume from facts already in the profile and prepares applications for approval. Covered by an automated test suite; the ATS form connectors have been tested against local replicas, not live employer sites.
 
-More case studies, including RAG, data science and full-stack work with architecture diagrams, are on the [portfolio site](https://engineering-portfolio-platform.vercel.app/). Some of that code lives in private repositories.
+**Design and specification (not yet built):** [AI Technical Demo Platform](https://github.com/KodandaraoChellapilli/ai-technical-demo-platform), a multi-agent platform that turns a learning objective into a verified tutorial.
+
+More case studies, including RAG, data science and full-stack work with architecture diagrams, are on the [portfolio site](https://ml-portfolio-indol.vercel.app/). Some of that code lives in private repositories.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:10B981,100:06B6D4&text=Skills&fontSize=22&fontColor=ffffff&fontAlignY=52" width="100%" alt="Skills" />
 
@@ -118,8 +120,8 @@ My approach: explain the architecture before the tools, teach debugging, testing
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:EC4899,100:7C3AED&text=Background&fontSize=22&fontColor=ffffff&fontAlignY=52" width="100%" alt="Background" />
 
-- **Agentic AI Engineer**, Renewable Innovations (2026 to present): LLM orchestration, RAG, tool integrations and guardrails for an internal operational AI assistant.
-- **Software Engineer**, Renewable Innovations (2023 to present): React and Spring Boot internal applications.
+- **Agentic AI Engineer (contract)**, Renewable Innovations (Sep 2026 to present): RAG, read-only tool integrations and guardrails for an internal AI assistant.
+- **Software Engineer**, Renewable Innovations (Dec 2023 to Aug 2026): React, TypeScript, Spring Boot and MySQL internal applications.
 - B.S. Computer Science, Brigham Young University–Hawaii. I also teach Python, SQL, machine learning and data engineering.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:4F46E5,50:7C3AED,100:06B6D4&section=footer" width="100%" alt="" />
