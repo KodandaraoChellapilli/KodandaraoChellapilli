@@ -10,6 +10,8 @@
 
 </div>
 
+> **Open to work.** I am looking for my next role: Data Scientist, Machine Learning Engineer, AI and Agentic AI Engineer, Applied AI and Forward Deployed Engineer, MLOps Engineer, Data and Analytics Engineer, Data Analyst, SQL Developer and Software Engineer. United States, remote or on-site, and open to relocation. If your team is hiring, please message me on [LinkedIn](https://www.linkedin.com/in/vinodh-chellapilli).
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:4F46E5,100:06B6D4&text=About&fontSize=22&fontColor=ffffff&fontAlignY=52" width="100%" alt="About" />
 
 I build LLM applications, machine learning systems and data pipelines, plus the full-stack software around them. I currently work on an internal AI assistant at Renewable Innovations, built on retrieval-augmented generation, tool calling and guardrails. Based in Orem, Utah.
