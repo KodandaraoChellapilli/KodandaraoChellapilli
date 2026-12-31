@@ -116,7 +116,7 @@ I teach and mentor students, professionals and career changers, starting from a 
 |---|---|
 | **Data science and technology, United States** | Python and data analysis, SQL, machine learning and AI, data engineering and ETL, Power BI and Tableau, AI coding agents (Claude Code, Cursor, GitHub Copilot, MCP), agentic AI, LLMs and RAG, full-stack development |
 | **Mathematics, India** | Calculus, statistics and probability, linear algebra and algebra to B.Sc. Agriculture students at Sun Institute of Agricultural Sciences, plus other graduate, undergraduate and high-school classes |
-| **Teaching assistant, BYU–Hawaii** (Apr 2023 to Jul 2024) | Supported object-oriented programming instruction |
+| **Computer Science teaching assistant and tutor, BYU–Hawaii** (Jan 2023 to Dec 2023) | Led a team of tutors, graded assignments with feedback, helped students with course material and hosted a debugging workshop |
 
 My approach: explain the architecture before the tools, teach debugging, testing, documentation and GitHub workflows, and help learners build portfolios and prepare for interviews.
 
